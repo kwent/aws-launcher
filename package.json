@@ -39,7 +39,7 @@
     "fileicon": "^0.3.3"
   },
   "devDependencies": {
-    "oxfmt": "^0.83.0",
+    "oxfmt": "^0.84.0",
     "oxlint": "^1.94.0",
     "vitest": "^5.0.0"
   }
